@@ -1,0 +1,22 @@
+# Local / machine-specific
+local.properties
+*.keystore
+*.jks
+
+# Build outputs
+/build/
+/app/build/
+*.apk
+*.aab
+*.idsig
+
+# Gradle
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# IDE
+.idea/
+*.iml
+.DS_Store

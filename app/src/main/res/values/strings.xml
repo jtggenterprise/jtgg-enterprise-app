@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JTGG ENTERPRISE</string>
+    <string name="stage_frame_open">Video Recording. Music Playing. Lights Flickering.</string>
+    <string name="stage_frame_close">Lights Dim... Music Fades... Recording Stops.</string>
+    <string name="tab_hub">HUB</string>
+    <string name="tab_music">MUSIC</string>
+    <string name="tab_about">ABOUT</string>
+    <string name="offline_message">You are offline — check your connection, then tap a tab to retry.</string>
+    <string name="mission_section">MISSION</string>
+    <string name="mission_headline">Empower workspaces, so people can truly encounter their work.</string>
+    <string name="mission_tagline">Lights out... Cameras off... Music fades...</string>
+    <string name="mission_body">JTGG Enterprises exists to encourage workforces to encounter their workplaces by empowering workspaces — sharing vital information and creating real opportunities to engage with workgroups.\n\nOur work moves through sacred geometry and divine guidance: the philosophical and scientific study of pattern, spiritual healing, artistic and whimsical musical works, and the beauty of Be-ing — fully surrendered to universal consciousness, exploring mind, body, heart, soul and spirit through astral projection, empathetic journeys, and metaphysical psychology.</string>
+    <string name="pillars_section">THE HOUSE, PILLAR BY PILLAR</string>
+    <string name="pillars_text">• Website — the public face of JTGG\n• BE-ing Stream — the live room: alerts, chat, stream boss\n• Domain — names, DNS, and the front door\n• Admin — the business, run from one desk\n• Adult 18+ — the grown-up side of the house, kept separate\n• Independent — work that answers to no one</string>
+    <string name="commitments_section">WHAT WE HOLD TO</string>
+    <string name="commitments_text">• Revelational — insight, honestly come by\n• Revolutionary — willing to change the shape of things\n• Relational — people before platforms\n• Religious &amp; Ritualistic — practice, repeated with intent\n• Rudimentary Guidance — first principles, taught plainly\n• Embracing AI — new tools, taken in with open eyes</string>
+    <string name="closing_question">What is the opinion of a stranger worth to you?</string>
+    <string name="closing_answer">Companionship</string>
+    <string name="services_section">LIVE SERVICES</string>
+    <string name="services_hint">Tap a service to open it. A service counts as up when it answers.</string>
+    <string name="btn_refresh">Refresh status</string>
+    <string name="btn_open_hub_browser">Open the Hub in the browser</string>
+    <string name="btn_open_music_browser">Open the Music page in the browser</string>
+    <string name="app_version">JTGG ENTERPRISE app v1.0</string>
+</resources>
